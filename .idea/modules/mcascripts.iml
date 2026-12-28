@@ -8,6 +8,7 @@
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
-    <orderEntry type="library" name="MCA Selector" level="project" />
+    <orderEntry type="library" scope="PROVIDED" name="MCA Selector" level="project" />
+    <orderEntry type="library" name="groovy-5.0.0" level="project" />
   </component>
 </module>
