@@ -2,11 +2,10 @@
   <library name="MCA Selector">
     <CLASSES>
       <root url="file://$USER_HOME$/AppData/Local/Programs/MCA Selector" />
-      <root url="file://$USER_HOME$/AppData/Local/Programs/MCA Selector/lib" />
+      <root url="jar://$USER_HOME$/AppData/Local/Programs/MCA Selector/app/mcaselector-2.8-all.jar!/" />
     </CLASSES>
     <JAVADOC />
     <SOURCES />
     <jarDirectory url="file://$USER_HOME$/AppData/Local/Programs/MCA Selector" recursive="false" />
-    <jarDirectory url="file://$USER_HOME$/AppData/Local/Programs/MCA Selector/lib" recursive="false" />
   </library>
 </component>
