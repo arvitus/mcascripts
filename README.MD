@@ -17,6 +17,8 @@ They can be used in the `Filter chunks (Ctrl + F)` dialog of MCA.
 - [ContainsBiomes](./filters/ContainsBiomes.groovy) | Select all chunks that contain any of the specified biomes
 - [ContainsTopLevelTag](./filters/ContainsTopLevelTag.groovy) |
   Select all chunks that contain the specified top level tag
+- [FindContainerItems](filters/FindContainerItems.groovy) |
+  Output the coordinates of configured containers containing matching items
 - [FindMobs](./filters/FindMobs.groovy) | Output the location of all mobs of the specified type to a file
 
 ### Modifiers (Change NBT)
